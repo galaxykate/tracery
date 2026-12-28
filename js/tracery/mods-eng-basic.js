@@ -68,7 +68,10 @@ var baseEngModifiers = {
 		console.log(s);
 		var s2 = s.split(" ");
 
-		var finished = baseEngModifiers.s(s2[0]) + " " + s2.slice(1).join(" ");
+		var finished = baseEngModifiers.s(s2[0]);
+		if (s2.length > 1) {
+			finished += " " + s2.slice(1).join(" ");
+		}
 		console.log(finished);
 		return finished;
 	},
